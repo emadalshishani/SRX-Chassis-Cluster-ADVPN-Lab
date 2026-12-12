@@ -25,6 +25,10 @@ Converting the HQ hub of an ADVPN lab from a single SRX into a two-node chassis 
 
 ## 1. Topology and addressing
 
+![SRX-Chassis-Cluster-ADVPN-Lab topology](docs/images/SRX-Chassis-Cluster-ADVPN-Lab.svg)
+
+![SRX-Chassis-Cluster-ADVPN-Lab alternate topology](docs/images/SRX-Chassis-Cluster-ADVPN-Lab1.svg)
+
 | Item | Value |
 |---|---|
 | ISP-facing link | `reth0` = 10.10.30.1/29, peer 10.10.30.2 (AS 1000), security zone `branch` |
